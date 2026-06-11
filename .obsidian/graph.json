@@ -1,0 +1,22 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [],
+  "collapse-display": true,
+  "showArrow": true,
+  "textFadeMultiplier": -0.5,
+  "nodeSizeMultiplier": 1.87179930795848,
+  "lineSizeMultiplier": 3.83858131487889,
+  "collapse-forces": false,
+  "centerStrength": 0.749134948096886,
+  "repelStrength": 11.7993079584775,
+  "linkStrength": 1,
+  "linkDistance": 128,
+  "scale": 1.0534979423868311,
+  "close": true
+}

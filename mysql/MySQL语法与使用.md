@@ -1,0 +1,20 @@
+- 简述 DDL、DML、DQL、DCL、TCL 的区别
+- 说说 `select *` 的弊端
+- `where`、`group by`、`having`、`order by`、`limit` 的执行顺序
+- `union` 和 `union all` 的区别
+- `inner join`、`left join`、`right join`、`full join` 的区别
+- 子查询分为哪几类，相关子查询与非相关子查询区别
+- `exists` 和 `in` 的使用场景与差异
+- `like` 模糊查询 `%xx`、`xx%`、`%xx%` 效率有什么不同
+- MySQL 中 `null` 和空字符串 `''` 的区别
+- `ifnull`、`coalesce` 函数的作用
+- 如何实现分页查询，大数据量分页存在什么问题
+- 什么是视图，视图的优缺点
+- 什么是存储过程，存储过程和函数的区别
+- 什么是触发器，触发器的使用限制
+- 什么是事件调度器（Event），如何开启使用
+- 解释主键、唯一键、普通索引键的区别
+- 一张表可以有多个主键吗，可以有多个唯一索引吗
+- 自增主键如果删除数据，自增值是否会复用
+- `delete`、`truncate`、`drop` 三者区别
+- 如何批量更新、批量插入数据
